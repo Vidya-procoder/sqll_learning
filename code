@@ -1,0 +1,22 @@
+create table progress(
+java int,
+sqll int,
+html int);
+alter table progress add column collection int ;
+alter table progress change collection Collection int ;
+alter table progress change Collection Collection  double ;  
+create table prog(
+java int,
+sqll int,
+html int);
+alter table prog change sqll sqll  varchar(100); 
+insert into prog values (1,2,5),(5,6,7);
+delete from prog where sqll =2;
+select * from prog;
+delete from progress;
+update prog set java=6;
+update prog set html = 2 where html =5;
+update prog set java =5 where sqll =2;
+use learn_sql;
+ truncate table prog;
+
